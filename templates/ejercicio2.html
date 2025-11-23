@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 2</title>
+    <link rel="stylesheet" href="/static/css/estilosIndex.css">
+</head>
+<body>
+
+<div class="form-container form-ej2">
+    <h2>Ingreso de Usuario</h2>
+
+    <form action="/ejercicio2" method="post">
+
+        <label for="usuario">Usuario:</label>
+        <input type="text" id="usuario" name="usuario" required>
+
+        <label for="password">Contraseña:</label>
+        <input type="password" id="password" name="password" required>
+
+        <button type="submit">Ingresar</button>
+    </form>
+
+    {% if mensaje %}
+        <div class="resultado">
+            <p>{{ mensaje }}</p>
+        </div>
+    {% endif %}
+
+</div>
+
+</body>
+</html>
